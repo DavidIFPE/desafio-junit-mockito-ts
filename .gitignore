@@ -1,0 +1,27 @@
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs and temporary files
+*.log
+hs_err_pid*
+.mtj.tmp/
+
+# Maven-specific ignores (if using Maven)
+/target/
+
+# Gradle-specific ignores (if using Gradle)
+.gradle/
+/build/
+
+# IDE-specific files (Eclipse, IntelliJ, VS Code, etc.)
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+*.iml
